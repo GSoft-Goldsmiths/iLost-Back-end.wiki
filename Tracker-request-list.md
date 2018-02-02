@@ -1,4 +1,3 @@
-## Tracker request list
 
 The app should be able to control the tracker with these features:
 
