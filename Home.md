@@ -10,3 +10,5 @@ https://www.hurl.it/#top
 
 webhook url for our slack: https://hooks.slack.com/services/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
 
+Useful apps for HTTP requests
+https://play.google.com/store/apps/details?id=org.mushare.httper&hl=en
