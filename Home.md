@@ -12,3 +12,5 @@ webhook url for our slack: https://hooks.slack.com/services/T7FTCC90A/B8UJT48EL/
 
 Useful android app for HTTP requests
 https://play.google.com/store/apps/details?id=org.mushare.httper&hl=en
+
+Postman app
